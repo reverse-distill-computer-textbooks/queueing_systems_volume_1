@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 199" role="img" aria-labelledby="t d">
+<title id="t">Flow across a finite queue boundary</title><desc id="d">Offered customers reach a gate. Accepted customers join the queue and later depart; rejected customers leave without joining.</desc>
+<rect width="700" height="199" rx="14" fill="#eaf5fb"/>
+<g font-family="system-ui,sans-serif" font-size="19" fill="#143650"><text x="26" y="43" font-weight="bold">Track the boundary before computing a mean</text>
+<text x="26" y="100">Offered</text><text x="139" y="100">→ Admission →</text><text x="335" y="100">Queue + service</text><text x="535" y="100">→ Departures</text>
+<text x="159" y="140">↓</text><text x="143" y="175">Blocked</text></g></svg>

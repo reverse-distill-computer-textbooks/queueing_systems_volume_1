@@ -1,0 +1,67 @@
+[
+  {
+    "file": "start.md",
+    "title": "Start here",
+    "part": "Orientation"
+  },
+  {
+    "file": "chapters/01.md",
+    "title": "Chapter 1. Draw the system before solving it",
+    "part": "Preliminaries"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "Chapter 2. Find the stochastic state that predicts the next event",
+    "part": "Preliminaries"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "Chapter 3. Solve equilibrium with fluxes across occupancy levels",
+    "part": "Elementary theory"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "Chapter 4. Equilibrium when the queue length is not enough",
+    "part": "Elementary theory"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "Chapter 5. The one-server model with general service times",
+    "part": "Intermediate theory"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "Chapter 6. Renewal arrivals with memoryless servers",
+    "part": "Intermediate theory"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "Chapter 7. Turn transforms into probabilities with random marks",
+    "part": "Intermediate theory"
+  },
+  {
+    "file": "chapters/08.md",
+    "title": "Chapter 8. Waiting and idle time in the general single-server queue",
+    "part": "Advanced theory"
+  },
+  {
+    "file": "chapters/epilogue.md",
+    "title": "Epilogue. From a solved queue to a useful model",
+    "part": "Epilogue"
+  },
+  {
+    "file": "chapters/appendix-i.md",
+    "title": "Appendix I. Using transforms to analyze queues",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/appendix-ii.md",
+    "title": "Appendix II. Probability foundations for queue analysis",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/back-matter.md",
+    "title": "Back matter. Finding symbols, formulas, and concepts",
+    "part": "Reference material"
+  }
+]
